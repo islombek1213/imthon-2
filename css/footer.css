@@ -1,0 +1,28 @@
+.footer{
+    padding: 24px 0;
+    background-color: #222222;
+    display: flex;
+}
+.dis{
+    display: flex;
+    gap: 10px;
+    font-size: 24px;
+    align-items: center;
+}
+.pushti{
+    color: #DE2E54;
+    font-size: 18px;
+}
+.songiul{
+    display: flex;
+    gap: 32px;
+}
+.oq{
+    color: white;
+    font-size: 18px;
+}
+.fotr{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

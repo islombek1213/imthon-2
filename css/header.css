@@ -1,0 +1,33 @@
+.header-nav{
+    display: flex;
+    justify-content: start;
+    padding: 24px 0;
+}
+.header-ul2{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 175px;
+}
+.header-buttonp{
+    font-size: 15px;
+    border: #DE2E54 3px solid;
+    border-radius: 8px;
+    background-color: white;
+    width: 228px;
+    height: 87px;
+    color: #DE2E54;
+}
+.headerlips{
+    font-size: 24px;
+    color: #DE2E54;
+}
+.headerlip{
+    font-size: 14px;color: #DE2E54;
+}
+.headerli{
+    font-size: 14px;
+}
+.headerli{
+    color: black;
+}
